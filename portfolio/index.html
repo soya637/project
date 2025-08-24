@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soya's Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head><style>
+    
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #f0f4f8, #d9e2ec);
+  color: #333;
+
+}
+
+
+.hero {
+
+padding: 60px 20px;
+  text-align: center;
+
+  color: black;
+}
+.hero h1 {
+  font-size: 2.5rem;
+}
+.hero button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  background: #0078d4;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+}
+.hero button:hover {
+  background: #005a9e;
+}
+
+
+.details {
+  padding: 40px 20px;
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+.c {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+.c:hover {
+  transform: scale(1.05);
+}
+
+
+.flex-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 40px 20px;
+  background: #e3f2fd;
+}
+.flex-item {
+  flex: 1 1 300px;
+  margin: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0078d4;
+  color: white;
+}
+</style>
+<script>
+    function toggleDetails() {
+  const section = document.getElementById("details");
+  section.style.display = section.style.display === "none" ? "block" : "none";
+}
+</script>
+<body>
+  <header class="hero">
+    <h1>Welcome to Soya's Portfolio</h1>
+    <p>Creative  Web Developer  | Python , Java & C</p>
+    <button onclick="toggleDetails()">Toggle Details</button>
+  </header>
+
+  <hr><section class="details" id="details">
+    <div class="grid-container">
+      <div class="c">💻 <strong>Skills</strong><br>Python, VB.NET, HTML, CSS, JS</div>
+      <div class="c">🎨 <strong>Design</strong><br>UI/UX, web pages</div>
+      <div class="c">📁 <strong>Projects</strong><br> Portfolio Page</div>
+      <div class="c">🔗 <strong>Connect</strong><br>Email, GitHub, LinkedIn</div>
+    </div>
+
+  </section>
+  
+
+  <section class="flex-section">
+    <div class="flex-item">
+      <h2>About Me</h2>
+      <p>I’m a passionate learner building cool things with Visual Studio and web tech. I love clean layouts and interactive features!</p>
+    </div>
+    <div class="flex-item">
+      <h2>Goals</h2>
+      <ul>
+        <li>✅ To create web pages</li>
+        <li>✅  Problem solving </li>
+        
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Done by soya</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
